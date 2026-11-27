@@ -1,0 +1,13 @@
+﻿namespace GymManagmentSystem.Entites
+{
+    //Not A Table But Part Of Table
+    public class Address
+    {
+        public int BuildingNumber { get; set; }
+        public string Street { get; set; }
+        public string City { get; set; }
+
+
+
+    }
+}

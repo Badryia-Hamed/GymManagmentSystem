@@ -1,0 +1,47 @@
+﻿
+
+@{
+    //C# Code
+    int age = 21;
+    string PageTitel = "Plans";
+    List<int> number = new List<int>()
+    {
+        1,2,3,4,5,6
+    };
+}
+
+
+<html>
+    <head>
+        <title>@PageTitel</title>
+    </head>
+    <body>
+
+        <h1>This Is Test Page For Plans Controller And Test Action</h1>
+        <p> Age =@age --> You can print the value inside variable</p>
+        <p> Age + 1 @age + 1 --> Here it sees the 1 as Text not an intger</p>
+        <p> (Age + 1) @(age + 1) --> Use the () to clculate the value </p>
+
+
+        @if (age > 18)
+            {
+                <p>Adults --> Printed Using if </p>                
+            }
+            else
+            {
+                <p>Manor --> Does't match the condition! '</p>                
+            }
+
+        @foreach(var item in number)
+        {
+            <p>@item</p>
+        }
+
+        <!--Comments-->
+        @*C# Comments*@
+        
+        <!-- <a href="/Home/Index">Home</a> -->
+        <a asp-controller="Home" asp-action="Index">Home</a> @* C# Tag Helper *@ 
+
+    </body>
+</html>
