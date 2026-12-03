@@ -7,9 +7,9 @@ namespace GymManagmentSystem.Contexts
 {
     public class GymDbContext :DbContext
     {
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        public GymDbContext(DbContextOptions<GymDbContext> options) : base(options)
         {
-            optionsBuilder.UseSqlServer("Server =.; Database = GymManagement; Trusted_Connection = True; TrustServerCertificate = True;");
+            
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
